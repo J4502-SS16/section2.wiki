@@ -1,8 +1,8 @@
 The date indicates the day it is due in class. You should come prepared to discuss the readings and what you've learned.  
 Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product/0321965515?psc=1&redirect=true&ref_=od_aui_detailpages00), and Wielgosik references [How to Code in HTML and CSS](http://howtocodeinhtml.com/).
 
-|--Date--|Topic|Reading due for class
-|--------|--------------------------------------|------|
+|Date|Topic|Reading due for class
+|-----------|--------------------------------------|------|
 |Jan. 25|Web Standards|http://danielmall.com/articles/content-display-patterns/, http://www.zeldman.com/2016/01/05/13913/, Wielgosik, Ch. 1|
 |Jan. 27|Introduction to HTML and XHTML|Wielgosik, Ch. 2|
 |Feb. 1|Atom and Github|Wielgosik, Ch. 3; TeamTreehouse, Why Version Control Matters and Getting Started with Git https://teamtreehouse.com/library/git-basics|
