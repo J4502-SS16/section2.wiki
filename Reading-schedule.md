@@ -6,15 +6,15 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Jan. 25|Web Standards|http://danielmall.com/articles/content-display-patterns/, http://www.zeldman.com/2016/01/05/13913/, Wielgosik, Ch. 1|
 |Jan. 27|Introduction to HTML and XHTML|Wielgosik, Ch. 2|
 |Feb. 1|Atom and Github|Wielgosik, Ch. 3; TeamTreehouse, Why Version Control Matters and Getting Started with Git https://teamtreehouse.com/library/git-basics|
-|Feb. 3|First webpage|TeamTreehouse, first three items, http://teamtreehouse.com/library/how-to-make-a-website|
+|Feb. 3|First webpage|TeamTreehouse, first three items, http://teamtreehouse.com/library/how-to-make-a-website; Krug, Introduction and Ch. 1|
 |Feb. 8|CSS|Wielgosik, Ch. 5|
 |Feb. 10|Styled web page|Wielgosik, Ch. 7|
-|Feb. 15|Usability|Krug, Ch. X
-|Feb. 17|Usability|https://www.youtube.com/watch?v=QckIzHC99Xc, http://alistapart.com/article/how-we-hold-our-gadgets|
+|Feb. 15|Usability|Krug, Ch. 2-3|
+|Feb. 17|Usability|https://www.youtube.com/watch?v=QckIzHC99Xc, http://alistapart.com/article/how-we-hold-our-gadgets, Krug, Ch. 9|
 |Feb. 24|Typography|TBD|
-|Feb. 29|Type and grids, designing for mobile|http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12|
-|March 2|Color, contrast, balance|TeamTreehouse, https://teamtreehouse.com/library/mockups-for-responsive-design|
-|March 7|HTML5|TBD|
+|Feb. 29|Type and grids, designing for mobile|http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12, Krug, Ch. 10|
+|March 2|Color, contrast, balance|TeamTreehouse, https://teamtreehouse.com/library/mockups-for-responsive-design, Krug, Ch. 6|
+|March 7|HTML5|Krug, Ch. 7|
 |March 17|Browser testing|http://patrickgarvin.com/blog/?p=1877|
 |March 21|CSS3|TBD|
 |March 23|CSS3|TBD|
