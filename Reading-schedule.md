@@ -9,7 +9,7 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Feb. 3|First webpage|TeamTreehouse, first three items, http://teamtreehouse.com/library/how-to-make-a-website; Krug, Introduction and Ch. 1|
 |Feb. 8|CSS|Wielgosik, Ch. 5|
 |Feb. 10|Styled web page|Wielgosik, Ch. 7|
-|Feb. 15|Usability|Krug, Ch. 2-3|
+|Feb. 15|Usability|Krug, Ch. 2-3, http://www.niemanlab.org/2015/12/usability-overtakes-design/|
 |Feb. 17|Usability|https://www.youtube.com/watch?v=QckIzHC99Xc, http://alistapart.com/article/how-we-hold-our-gadgets, Krug, Ch. 9|
 |Feb. 24|Typography|https://ia.net/know-how/the-web-is-all-about-typography-period, https://ia.net/know-how/the-web-is-all-about-typography-period|
 |Feb. 29|Type and grids, designing for mobile|http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12, Krug, Ch. 10|
