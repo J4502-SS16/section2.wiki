@@ -11,7 +11,7 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Feb. 10|Styled web page|Wielgosik, Ch. 7|
 |Feb. 15|Usability|Krug, Ch. 2-3, http://www.niemanlab.org/2015/12/usability-overtakes-design/, http://www.poynter.org/2012/new-poynter-eyetrack-research-reveals-how-people-read-news-on-tablets/191875/|
 |Feb. 17|Usability|https://www.youtube.com/watch?v=QckIzHC99Xc, http://alistapart.com/article/how-we-hold-our-gadgets, Krug, Ch. 9|
-|Feb. 24|Typography|https://ia.net/know-how/the-web-is-all-about-typography-period, http://alistapart.com/article/how-we-read|
+|Feb. 24|Typography|https://ia.net/know-how/the-web-is-all-about-typography-period, http://alistapart.com/article/how-we-read, https://robinrendle.com/essays/new-web-typography/|
 |Feb. 29|Type and grids|http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12, Krug, Ch. 10|
 |March 2|Color, contrast, balance|TeamTreehouse, https://teamtreehouse.com/library/mockups-for-responsive-design, Krug, Ch. 6|
 |March 7|HTML5|Krug, Ch. 7|
