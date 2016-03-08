@@ -15,7 +15,7 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Feb. 29|Type and grids|http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12, Krug, Ch. 10|
 |March 2|Color, contrast, balance|TeamTreehouse, https://teamtreehouse.com/library/mockups-for-responsive-design, Krug, Ch. 6|
 |March 7|HTML5|Krug, Ch. 7|
-|March 17|Browser testing|http://patrickgarvin.com/blog/?p=1877|
+|March 15|Browser testing|http://patrickgarvin.com/blog/?p=1877|
 |March 21|CSS3|TBD|
 |March 23|CSS3|TBD|
 |April 4|Javascript|TBD|
